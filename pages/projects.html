@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Digsite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700&family=Orbitron:wght@600;700&display=swap">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="projects-page">
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a class="site-brand" href="../index.html">
+        <img src="../assets/images/digsite_icon.png" alt="Digsite logo">
+        <span>DIGSITE</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a class="active" href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="socials.html">Socials</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="projects-stage">
+    <section class="projects-selector" aria-label="Select Project">
+      <div class="projects-heading-bar">
+        <h1>Select Project</h1>
+      </div>
+
+      <div class="projects-panel">
+        <div class="projects-list-column">
+          <ul
+            id="project-select-list"
+            class="project-select-list"
+            role="listbox"
+            aria-label="Projects"
+          ></ul>
+        </div>
+
+        <article
+          id="project-detail"
+          class="project-detail-panel"
+          aria-live="polite"
+        ></article>
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/js/projects.js"></script>
+</body>
+</html>

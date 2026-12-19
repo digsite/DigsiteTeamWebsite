@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Home | Digsite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700&family=Orbitron:wght@600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="home-digsite">
+  <!-- Full-screen YouTube background video (HTTP/HTTPS) or thumbnail fallback (file://) -->
+  <div class="digsite-bg">
+    <img id="digsite-bg-fallback" class="digsite-bg-fallback" src="" alt="" aria-hidden="true">
+    <div class="digsite-bg-frame" aria-hidden="true">
+      <div id="digsite-bg-video"></div>
+    </div>
+    <div id="digsite-bg-curtain" class="digsite-bg-curtain" aria-hidden="true"></div>
+    <div class="digsite-logo-wrap">
+      <img
+        class="digsite-logo"
+        src="assets/images/digsite_logo.png"
+        alt="DIGSITE"
+      >
+    </div>
+    <div class="digsite-bg-overlay" aria-hidden="true"></div>
+  </div>
+
+  <main class="digsite-menu-stage">
+    <section class="digsite-menu-panel" aria-label="Main menu">
+      <nav aria-label="Main navigation">
+        <ul class="digsite-menu-list">
+          <li><a class="digsite-menu-link is-active" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="digsite-menu-link" href="pages/projects.html">Projects</a></li>
+          <li><a class="digsite-menu-link" href="pages/socials.html">Socials</a></li>
+          <li><a class="digsite-menu-link" href="pages/about.html">About Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="digsite-menu-footer">
+        <div class="digsite-video-controls">
+          <button
+            type="button"
+            class="digsite-video-btn"
+            id="prev-video-btn"
+            aria-label="Previous background video"
+            title="Previous background video"
+          >&#8249;</button>
+          <a
+            id="digsite-video-link"
+            class="digsite-video-title"
+            href="https://www.youtube.com/@DigsiteCrew"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Loading video...</a>
+          <button
+            type="button"
+            class="digsite-video-btn"
+            id="next-video-btn"
+            aria-label="Next background video"
+            title="Next background video"
+          >&#8250;</button>
+        </div>
+        <div class="digsite-menu-meta">
+          <span class="digsite-video-counter" id="video-counter"></span>
+          <button
+            type="button"
+            class="digsite-video-toggle"
+            id="toggle-bg-btn"
+            aria-pressed="false"
+            title="Stop background video"
+          >Stop</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
